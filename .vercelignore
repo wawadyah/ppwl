@@ -1,0 +1,11 @@
+/vendor
+/node_modules
+.env
+/storage/*.key
+/storage/logs/*
+/*.tex
+/*.pdf
+/nginx
+/docker
+Dockerfile*
+docker-compose.yml
